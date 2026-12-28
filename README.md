@@ -17,11 +17,7 @@
 
 ## 👨‍💻 About
 
-I'm a Computer Science undergraduate working in DevOps, with a foundation in Python backend development. I focus on cloud infrastructure, infrastructure as code, containerization, and CI/CD.
-
-Currently working as a **DevOps professional at Devsoul Technologies**, while building and documenting hands-on projects across AWS, Terraform, Docker, GitHub Actions, and Kubernetes.
-
-I prefer learning by building systems end to end: designing the infrastructure, automating the delivery path, deploying applications, and troubleshooting what breaks.
+I'm a Computer Science undergraduate working in DevOps, with a foundation in Python backend development. I focus on cloud infrastructure, infrastructure as code, containerization, CI/CD, AWS Cloud, Terraform, Kubernetes.
 
 <br>
 
