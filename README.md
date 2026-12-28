@@ -2,98 +2,116 @@
 
 # Ali Hassan
 
-**Junior DevOps Engineer | AWS Cloud | Terraform | Docker | CI/CD**
+**DevOps Engineer · AWS Cloud · Infrastructure Automation**
 
-Gujranwala, Pakistan · BS Computer Science, University of Gujrat
-
-[LinkedIn](https://www.linkedin.com/in/alihassanmg1/) · [Email](mailto:alihassan.nextgen@gmail.com) · [GitHub](https://github.com/alihassandev1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Hassan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alihassanmg1/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:alihassan.nextgen@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat&logo=github&logoColor=white)](https://github.com/alihassandev1)
 
 </div>
 
-## Profile
+<div align="center">
+<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/engineering-systems-map.svg" width="100%" alt="Engineering systems map connecting cloud, automation, orchestration, and backend development"/>
+</div>
 
-Computer Science undergraduate working in DevOps, with a background in Python backend development. I build and document cloud infrastructure, containerized applications, and automated delivery workflows using AWS, Terraform, Docker, and GitHub Actions.
+## About
 
-Currently working at **Devsoul Technologies** and developing practical skills in Kubernetes and cloud operations.
+Computer Science undergraduate focused on DevOps and cloud infrastructure, with a Python backend development background. I build practical projects around AWS, Terraform, Docker, and GitHub Actions, and have completed Kubernetes fundamentals through hands-on deployments.
 
-## Technical Skills
+Currently working at **Devsoul Technologies**, developing my experience in infrastructure automation, containerized application delivery, and cloud operations.
 
-| Area | Tools and technologies |
+## Core Technologies
+
+| Domain | Stack |
 |---|---|
-| **Cloud** | AWS: EC2, VPC, IAM, S3, RDS, ECS Fargate, ECR, Lambda, ALB, Auto Scaling, CloudWatch, SNS, Secrets Manager, SSM |
-| **Infrastructure as Code** | Terraform, reusable modules, S3 remote state |
-| **Containers & CI/CD** | Docker, Docker Compose, GitHub Actions, OIDC, self-hosted runners |
+| **Cloud** | AWS EC2, VPC, IAM, S3, RDS, ECS Fargate, ECR, Lambda, ALB, Auto Scaling, CloudWatch, SNS, Secrets Manager, SSM |
+| **Infrastructure** | Terraform, reusable modules, S3 remote state |
+| **Containers & delivery** | Docker, Docker Compose, GitHub Actions, OIDC, GHCR, ECR |
 | **Orchestration** | Kubernetes fundamentals: KIND, Deployments, StatefulSets, DaemonSets, Services, ConfigMaps, Secrets, PVCs, probes, resource controls |
-| **Systems** | Linux fundamentals, Git, shell basics |
-| **Backend** | Python, FastAPI, Django, REST APIs, PostgreSQL, SQLAlchemy, Alembic, OAuth 2.0, JWT |
+| **Systems** | Linux fundamentals, Git, Bash |
+| **Backend** | Python, FastAPI, Django, PostgreSQL, SQLAlchemy, Alembic, REST APIs, OAuth 2.0, JWT |
 
-## Selected Projects
+## Featured Work
 
-### Cloud Infrastructure
+### 01 · AWS Image Processing Platform
+**Terraform · ECS Fargate · ALB · RDS · S3 · Lambda · GitHub Actions**
 
-**[AWS Image Processing Platform](https://github.com/Alihassandev1/Terraform-projects./tree/main/project-3.0)** · *Terraform, ECS Fargate, ALB, RDS, S3, Lambda*
+An infrastructure project for a multi-service image application, provisioned through modular Terraform.
 
-- Designed modular, multi-AZ AWS infrastructure for a containerized frontend and backend.
-- Integrated private RDS, S3 image storage, event-driven Lambda processing, ECR, Secrets Manager, and CloudWatch.
-- Connected three application repositories to AWS using GitHub Actions and OIDC.
+- Multi-AZ VPC with public and private subnets.
+- Frontend and backend services on ECS Fargate behind an Application Load Balancer.
+- RDS PostgreSQL, S3 image storage, event-triggered Lambda processing.
+- ECR, Secrets Manager, CloudWatch, and GitHub Actions using OIDC.
 
-**[Auto-Scaling AWS Application Platform](https://github.com/Alihassandev1/Terraform-projects./tree/main/project-2.0)** · *Terraform, EC2, VPC, ALB, Auto Scaling*
+[View infrastructure and architecture →](https://github.com/Alihassandev1/Terraform-projects./tree/main/project-3.0)
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/aws-platform-architecture.svg" width="100%" alt="AWS architecture diagram for the image processing platform"/>
+</div>
+
+### 02 · Auto-Scaling AWS Application Platform
+**Terraform · EC2 · VPC · ALB · Auto Scaling · CloudWatch**
 
 - Progressed from a basic EC2 setup to a modular public/private AWS architecture.
-- Added private Dockerized instances behind an ALB and Auto Scaling Group.
-- Implemented remote state, SSM access, scoped IAM permissions, Secrets Manager, CloudWatch, and SNS alerts.
+- Deployed Dockerized EC2 workloads in private subnets behind an ALB and Auto Scaling Group.
+- Added S3 remote state, SSM access, scoped IAM, Secrets Manager, CloudWatch monitoring, and SNS alerts.
 
-### Kubernetes
+[Explore the five-phase Terraform project →](https://github.com/Alihassandev1/Terraform-projects./tree/main/project-2.0)
 
-**[Three-Tier E-commerce Deployment](https://github.com/Alihassandev1/threeTierApplication-Deployment-K8s)** · *KIND, Kubernetes, PostgreSQL*
+### 03 · Three-Tier Application on Kubernetes
+**KIND · Kubernetes · PostgreSQL · Docker**
 
-- Practised multi-node cluster setup and separated frontend, backend, and database workloads.
-- Configured Deployments, StatefulSet, DaemonSet, Services, ConfigMaps, Secrets, PVCs, LimitRange, and ResourceQuota.
+- Configured a local multi-node KIND cluster.
+- Deployed frontend, backend, and PostgreSQL workloads using DaemonSet, Deployment, and StatefulSet resources.
+- Practised Services, ConfigMaps, Secrets, PVCs, probes, LimitRange, and ResourceQuota.
 
-**[FastAPI Kubernetes API](https://github.com/Alihassandev1/fastapi-api-k8s)** · *FastAPI, PostgreSQL, Docker, Kubernetes*
+[View Kubernetes project →](https://github.com/Alihassandev1/threeTierApplication-Deployment-K8s)
 
-- Built an API with separate liveness and database-aware readiness endpoints.
-- Added Kubernetes Deployment and Service manifests.
+### 04 · LinkedOps — LinkedIn Automation
+**FastAPI · PostgreSQL · Docker · GitHub Actions**
 
-### Backend & Automation
+- Built a backend for LinkedIn OAuth, JWT authentication, encrypted token storage, AI-assisted content, and scheduled publishing.
+- Implemented background publishing and token-refresh jobs.
+- Added Docker packaging and CI workflows.
 
-**[LinkedOps](https://github.com/Alihassandev1/LinkedOps)** · *FastAPI, PostgreSQL, Docker, GitHub Actions*
+[View LinkedOps →](https://github.com/Alihassandev1/LinkedOps)
 
-- Built a LinkedIn automation backend with OAuth, JWT, encrypted token storage, AI-assisted content, and scheduled publishing.
-- Added background jobs and container build/publishing workflows.
+### 05 · DevPulse — Developer Community
+**Django · PostgreSQL · OAuth**
 
-**[DevPulse](https://github.com/Alihassandev1/DevPulse-the-ultimate-community-for-developers)** · *Django, PostgreSQL*
+- Built a developer community with Google and GitHub authentication.
+- Implemented developer profiles, rich-text publishing, image uploads, and search.
 
-- Developed a developer community platform with Google/GitHub authentication, profiles, rich-text publishing, and search.
+[View DevPulse →](https://github.com/Alihassandev1/DevPulse-the-ultimate-community-for-developers)
 
-## Experience
+## Experience & Education
 
 **DevOps — Devsoul Technologies**  
 *October 2026 – Present · Gujranwala, Pakistan*
 
-- Work with Linux, Docker, and GitHub Actions to containerize applications and automate image builds.
-- Practise AWS infrastructure provisioning and Terraform-based infrastructure as code.
-- Building Kubernetes experience through hands-on work with workloads, storage, and access controls.
-
-**Python Backend Developer Intern — Agile Developers (Remote)**  
-*December 2025 – January 2026*
-
-- Built REST API endpoints for a live Django application and contributed to its PostgreSQL-backed codebase.
-- Collaborated through Git pull requests and code reviews.
-
-## Education
+**Python Backend Developer Intern — Agile Developers**  
+*December 2025 – January 2026 · Remote*
 
 **BS Computer Science — University of Gujrat**  
-2024 – 2028 · CGPA: 3.1 / 4.0
+*2024 – 2028 · CGPA: 3.1 / 4.0*
 
 ## Current Focus
 
-Deepening Kubernetes fundamentals and improving AWS architecture, Terraform module design, CI/CD reliability, and operational troubleshooting.
+Kubernetes workload operations, AWS architecture, Terraform module design, CI/CD reliability, and observability.
+
+## GitHub
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alihassandev1&show_icons=true&hide_border=true&theme=transparent" alt="GitHub contribution statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alihassandev1&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+</div>
 
 ---
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alihassandev1&show_icons=true&hide_border=true&theme=default)](https://github.com/alihassandev1)
+**Gujranwala, Pakistan** · [LinkedIn](https://www.linkedin.com/in/alihassanmg1/) · [Email](mailto:alihassan.nextgen@gmail.com)
+
+*Building infrastructure that makes application delivery repeatable.*
 
 </div>
