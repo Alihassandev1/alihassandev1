@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="398" viewBox="0 0 900 398">
+<rect x="1" y="1" width="898" height="396" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="35" fill="#8b949e" font-family="monospace" font-size="12" letter-spacing="1.5">CAPABILITY MAP / PROJECT EVIDENCE</text>
+<g font-family="monospace">
+<rect x="24" y="57" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="44" y="83" fill="#ffb454" font-size="15" font-weight="700">AWS CLOUD</text><rect x="320" y="68" width="98" height="22" rx="11" fill="#3d2b12"/><text x="369" y="83" text-anchor="middle" fill="#ffb454" font-size="10">HANDS-ON</text>
+<text x="44" y="111" fill="#c9d1d9" font-size="12">EC2 · VPC · IAM · S3 · RDS · ECS · ECR</text><text x="44" y="132" fill="#8b949e" font-size="11">ALB · Lambda · Auto Scaling · CloudWatch · SSM</text>
+<rect x="462" y="57" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="482" y="83" fill="#bc8cff" font-size="15" font-weight="700">TERRAFORM / IaC</text><rect x="758" y="68" width="98" height="22" rx="11" fill="#2b1e3d"/><text x="807" y="83" text-anchor="middle" fill="#bc8cff" font-size="10">PROJECT-BASED</text>
+<text x="482" y="111" fill="#c9d1d9" font-size="12">Reusable modules · variables · outputs</text><text x="482" y="132" fill="#8b949e" font-size="11">S3 remote state · AWS architecture · 3 project tracks</text>
+<rect x="24" y="166" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="44" y="192" fill="#58a6ff" font-size="15" font-weight="700">CONTAINERS / CI-CD</text><rect x="320" y="177" width="98" height="22" rx="11" fill="#142b42"/><text x="369" y="192" text-anchor="middle" fill="#58a6ff" font-size="10">HANDS-ON</text>
+<text x="44" y="220" fill="#c9d1d9" font-size="12">Docker · Compose · GitHub Actions</text><text x="44" y="241" fill="#8b949e" font-size="11">OIDC · GHCR · ECR · self-hosted runners</text>
+<rect x="462" y="166" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="482" y="192" fill="#7aa2f7" font-size="15" font-weight="700">KUBERNETES</text><rect x="758" y="177" width="98" height="22" rx="11" fill="#17294a"/><text x="807" y="192" text-anchor="middle" fill="#7aa2f7" font-size="10">FOUNDATIONS</text>
+<text x="482" y="220" fill="#c9d1d9" font-size="12">KIND · Deployments · StatefulSets · Services</text><text x="482" y="241" fill="#8b949e" font-size="11">ConfigMaps · Secrets · PVCs · probes · resources</text>
+<rect x="24" y="275" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="44" y="301" fill="#3fb950" font-size="15" font-weight="700">LINUX / SYSTEMS</text><rect x="320" y="286" width="98" height="22" rx="11" fill="#153323"/><text x="369" y="301" text-anchor="middle" fill="#3fb950" font-size="10">FUNDAMENTALS</text>
+<text x="44" y="329" fill="#c9d1d9" font-size="12">Linux CLI · shell basics · system operations</text><text x="44" y="350" fill="#8b949e" font-size="11">Troubleshooting · logs · process inspection</text>
+<rect x="462" y="275" width="414" height="94" rx="10" fill="#111820" stroke="#30363d"/>
+<text x="482" y="301" fill="#f778ba" font-size="15" font-weight="700">BACKEND / DATA</text><rect x="758" y="286" width="98" height="22" rx="11" fill="#3a1f32"/><text x="807" y="301" text-anchor="middle" fill="#f778ba" font-size="10">PROJECT WORK</text>
+<text x="482" y="329" fill="#c9d1d9" font-size="12">Python · FastAPI · Django · REST APIs</text><text x="482" y="350" fill="#8b949e" font-size="11">PostgreSQL · SQLAlchemy · Alembic · OAuth · JWT</text>
+</g></svg>
