@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="194" viewBox="0 0 900 194">
+<rect x="1" y="1" width="898" height="192" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="450" y="31" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="12" letter-spacing="1.5">$ delivery-pipeline --overview</text>
+<line x1="95" y1="87" x2="805" y2="87" stroke="#30363d" stroke-width="4"/>
+<circle r="6" fill="#3fb950"><animateMotion dur="5s" repeatCount="indefinite" path="M95,87 L805,87"/></circle>
+<g font-family="monospace" text-anchor="middle">
+<g><circle cx="95" cy="87" r="28" fill="#111820" stroke="#58a6ff" stroke-width="2"/><text x="95" y="92" fill="#58a6ff" font-size="14" font-weight="700">01</text><text x="95" y="137" fill="#f0f6fc" font-size="12" font-weight="700">DESIGN</text><text x="95" y="156" fill="#8b949e" font-size="10">Architecture</text></g>
+<g><circle cx="272.5" cy="87" r="28" fill="#111820" stroke="#bc8cff" stroke-width="2"/><text x="272.5" y="92" fill="#bc8cff" font-size="14" font-weight="700">02</text><text x="272.5" y="137" fill="#f0f6fc" font-size="12" font-weight="700">PROVISION</text><text x="272.5" y="156" fill="#8b949e" font-size="10">Terraform · AWS</text></g>
+<g><circle cx="450" cy="87" r="28" fill="#111820" stroke="#2496ed" stroke-width="2"/><text x="450" y="92" fill="#2496ed" font-size="14" font-weight="700">03</text><text x="450" y="137" fill="#f0f6fc" font-size="12" font-weight="700">PACKAGE</text><text x="450" y="156" fill="#8b949e" font-size="10">Docker images</text></g>
+<g><circle cx="627.5" cy="87" r="28" fill="#111820" stroke="#ffb454" stroke-width="2"/><text x="627.5" y="92" fill="#ffb454" font-size="14" font-weight="700">04</text><text x="627.5" y="137" fill="#f0f6fc" font-size="12" font-weight="700">AUTOMATE</text><text x="627.5" y="156" fill="#8b949e" font-size="10">Actions · OIDC</text></g>
+<g><circle cx="805" cy="87" r="28" fill="#111820" stroke="#3fb950" stroke-width="2"/><text x="805" y="92" fill="#3fb950" font-size="14" font-weight="700">05</text><text x="805" y="137" fill="#f0f6fc" font-size="12" font-weight="700">RUN</text><text x="805" y="156" fill="#8b949e" font-size="10">ECS · Kubernetes</text></g>
+</g>
+<text x="450" y="181" text-anchor="middle" fill="#484f58" font-family="monospace" font-size="10">LEARN BY BUILDING · VERIFY BY RUNNING · IMPROVE BY DEBUGGING</text>
+</svg>
