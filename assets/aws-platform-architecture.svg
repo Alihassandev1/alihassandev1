@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-labelledby="title desc">
+<title id="title">AWS image service project architecture</title>
+<desc id="desc">GitHub Actions deploys container images to ECR. An application load balancer routes traffic to frontend and backend ECS Fargate services in private subnets. Backend connects to RDS and S3. S3 events invoke Lambda. CloudWatch and Secrets Manager support operations.</desc>
+<defs>
+ <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a2a"/><stop offset="1" stop-color="#172638"/></linearGradient>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#77c8dd" stroke-width="1.2"/></marker>
+ <filter id="soft"><feGaussianBlur stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="1038" height="428" rx="18" fill="url(#canvas)" stroke="#344b64"/>
+<text x="28" y="34" font-family="monospace" font-size="11" fill="#88a4c2" letter-spacing="1.7">PROJECT 03 / AWS IMAGE-SERVICE PLATFORM</text>
+
+<!-- GitHub delivery lane -->
+<rect x="28" y="58" width="192" height="320" rx="14" fill="#172b40" stroke="#41647d"/>
+<text x="48" y="84" font-family="Arial" font-size="12" fill="#79cfe2" font-weight="700">DELIVERY</text>
+<rect x="50" y="108" width="148" height="58" rx="9" fill="#203c54" stroke="#4b7899"/>
+<text x="124" y="131" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">GitHub Actions</text><text x="124" y="149" text-anchor="middle" fill="#91a9c1" font-size="10">OIDC authentication</text>
+<rect x="50" y="213" width="148" height="58" rx="9" fill="#203c54" stroke="#4b7899"/>
+<text x="124" y="237" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">Amazon ECR</text><text x="124" y="254" text-anchor="middle" fill="#91a9c1" font-size="10">Container images</text>
+<path d="M124 166V211" stroke="#77c8dd" stroke-width="1.7" marker-end="url(#arrow)"/>
+<circle r="4" fill="#7de4ef" filter="url(#soft)"><animateMotion dur="2.8s" repeatCount="indefinite" path="M124 167V207"/></circle>
+<text x="124" y="310" text-anchor="middle" fill="#839bb4" font-size="10">3 application repos</text>
+<text x="124" y="327" text-anchor="middle" fill="#839bb4" font-size="10">build / push / deploy</text>
+
+<!-- AWS boundary -->
+<rect x="250" y="58" width="762" height="320" rx="14" fill="#12253a" stroke="#3f7391" stroke-width="1.4"/>
+<text x="272" y="84" font-family="Arial" font-size="12" fill="#8bd9e9" font-weight="700">AWS · US-EAST-1</text>
+<rect x="276" y="105" width="710" height="72" rx="10" fill="#193448" stroke="#376a82"/>
+<text x="294" y="126" fill="#7ed1e4" font-size="10" font-family="monospace">PUBLIC SUBNETS</text>
+<rect x="490" y="135" width="170" height="34" rx="7" fill="#244c61" stroke="#65b4c8"/>
+<text x="575" y="157" text-anchor="middle" fill="#f0f6fc" font-size="12" font-weight="700">Application Load Balancer</text>
+<rect x="276" y="194" width="710" height="160" rx="10" fill="#172b34" stroke="#477f6b"/>
+<text x="294" y="216" fill="#7bd6a9" font-size="10" font-family="monospace">PRIVATE SUBNETS / MULTI-AZ</text>
+<rect x="320" y="244" width="145" height="54" rx="8" fill="#21433f" stroke="#4e967c"/>
+<text x="392" y="266" text-anchor="middle" fill="#f0f6fc" font-size="12" font-weight="700">Frontend</text><text x="392" y="283" text-anchor="middle" fill="#a4c8ba" font-size="10">ECS Fargate</text>
+<rect x="515" y="244" width="145" height="54" rx="8" fill="#21433f" stroke="#4e967c"/>
+<text x="587" y="266" text-anchor="middle" fill="#f0f6fc" font-size="12" font-weight="700">Backend</text><text x="587" y="283" text-anchor="middle" fill="#a4c8ba" font-size="10">ECS Fargate</text>
+<rect x="730" y="238" width="112" height="48" rx="8" fill="#4b3c27" stroke="#b18b4c"/>
+<text x="786" y="258" text-anchor="middle" fill="#fff1d2" font-size="12" font-weight="700">RDS</text><text x="786" y="274" text-anchor="middle" fill="#d7bf97" font-size="10">PostgreSQL</text>
+<rect x="864" y="238" width="100" height="48" rx="8" fill="#4b3c27" stroke="#b18b4c"/>
+<text x="914" y="258" text-anchor="middle" fill="#fff1d2" font-size="12" font-weight="700">S3</text><text x="914" y="274" text-anchor="middle" fill="#d7bf97" font-size="10">Image storage</text>
+<rect x="864" y="302" width="100" height="38" rx="8" fill="#3c3152" stroke="#8a76b5"/>
+<text x="914" y="326" text-anchor="middle" fill="#eee7ff" font-size="11" font-weight="700">Lambda</text>
+<rect x="710" y="302" width="132" height="38" rx="8" fill="#263c54" stroke="#52799c"/>
+<text x="776" y="326" text-anchor="middle" fill="#d8e8fa" font-size="11">Secrets Manager</text>
+
+<!-- connections -->
+<path d="M660 151H690V232H392V242" fill="none" stroke="#77c8dd" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M575 169V232H587V242" fill="none" stroke="#77c8dd" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M660 271H728" fill="none" stroke="#e0b76d" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M660 284H850" fill="none" stroke="#e0b76d" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M914 286V300" fill="none" stroke="#c2a4f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M842 320H858" fill="none" stroke="#c2a4f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M198 242H235V80H490V134" fill="none" stroke="#77c8dd" stroke-width="1.4" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<circle r="4" fill="#7de4ef" filter="url(#soft)"><animateMotion dur="5s" repeatCount="indefinite" path="M198 242H235V80H490V134"/></circle>
+
+<text x="520" y="403" text-anchor="middle" fill="#7f99b2" font-family="monospace" font-size="10">ALB INGRESS · PRIVATE COMPUTE · MANAGED DATA · EVENT-DRIVEN PROCESSING</text>
+</svg>
