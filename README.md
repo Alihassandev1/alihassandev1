@@ -1,22 +1,28 @@
-## 👨‍💻 About
-
-I'm a Computer Science undergraduate working in DevOps, with a foundation in Python backend development. I focus on cloud infrastructure, infrastructure as code, containerization, CI/CD, AWS Cloud, Terraform, Kubernetes.
+<div align="center">
+<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/status-banner.svg" alt="Current build track: Cloud Infrastructure and DevOps" width="100%"/>
 
 <br>
 
-## 📊 Engineering Stack — Evidence & Focus
+### `Junior DevOps Engineer` · `AWS Cloud & Terraform` · `Python Backend`
+**BS Computer Science · University of Gujrat**
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/skill-matrix.svg" alt="Skill and project evidence map" width="100%"/>
-<sub>Labels describe the type of experience shown in my projects; they are not certification levels or benchmark scores.</sub>
+[![Email](https://img.shields.io/badge/Email-alihassan.nextgen%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:alihassan.nextgen@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Hassan-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/alihassanmg1/)
+[![GitHub](https://img.shields.io/badge/GitHub-alihassandev1-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/alihassandev1)
+
 </div>
 
 <br>
 
-## ⚙️ Application Delivery Pipeline
+## 👨‍💻 About
+
+I'm a Computer Science undergraduate working in DevOps engineer: AWS, Kubernetes, Terraform and CI/CD with a foundation in Python backend development. I focus on cloud infrastructure, infrastructure as code, containerization, and CI/CD.
+
+## 📊 Engineering Stack — Evidence & Focus
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/delivery-pipeline.svg" alt="Design, provision, package, automate and run pipeline" width="100%"/>
+<img src="https://raw.githubusercontent.com/Alihassandev1/alihassandev1/main/assets/engineering-systems-map.svg" alt="Skill and project evidence map" width="100%"/>
+<sub>Labels describe the type of experience shown in my projects; they are not certification levels or benchmark scores.</sub>
 </div>
 
 <br>
@@ -68,9 +74,7 @@ timeline
 
 ## 🔍 Current Learning Focus
 
-- **Kubernetes:** strengthening workload management, networking, storage, probes, RBAC and cluster operations through practical labs.
-- **AWS & Terraform:** improving infrastructure design, module composition, security boundaries and operational observability.
-- **Delivery engineering:** making CI/CD workflows more reliable, secure and repeatable.
+Deepening Kubernetes fundamentals and improving AWS architecture, Terraform module design, CI/CD reliability, and operational troubleshooting.
 
 <br>
 
@@ -112,20 +116,3 @@ timeline
 <br>
 
 ---
-
-<div align="center">
-
-### 📟 Contact / Profile
-
-| | |
-|---|---|
-| **Role** | DevOps · Cloud Infrastructure |
-| **Location** | Gujranwala, Pakistan |
-| **Education** | BS Computer Science · University of Gujrat |
-| **Email** | [alihassan.nextgen@gmail.com](mailto:alihassan.nextgen@gmail.com) |
-| **LinkedIn** | [linkedin.com/in/alihassanmg1](https://www.linkedin.com/in/alihassanmg1/) |
-| **GitHub** | [github.com/alihassandev1](https://github.com/alihassandev1) |
-
-*“Build it, automate it, understand what happens when it fails.”*
-
-</div>
